@@ -1,0 +1,846 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>G2BMS Aluminium Alloy Wall Capping | Seal Out Water. Stop Wall Damage.</title>
+<meta name="description" content="G2BMS Aluminium Alloy Wall Capping forms a durable protective shield over the top of your perimeter wall — preventing water penetration and weather damage before it starts.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#12161A;
+    --charcoal:#1B2024;
+    --charcoal-2:#242B30;
+    --steel:#5B6670;
+    --steel-light:#8A96A0;
+    --silver:#C9D0D6;
+    --offwhite:#F3F5F6;
+    --white:#FFFFFF;
+    --water:#3E7089;
+    --water-deep:#2C5064;
+    --brand-red:#7C2331;
+    --brand-red-deep:#5E1A25;
+    --line: rgba(255,255,255,0.12);
+    --line-dark: rgba(18,22,26,0.12);
+    --radius: 4px;
+    --wrap: 1180px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:'Inter',sans-serif;
+    color:var(--ink);
+    background:var(--white);
+    line-height:1.55;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3,.display{
+    font-family:'Archivo',sans-serif;
+    font-weight:700;
+    letter-spacing:-0.01em;
+    margin:0;
+  }
+  a{color:inherit;text-decoration:none;}
+  img{max-width:100%;display:block;}
+  .wrap{max-width:var(--wrap);margin:0 auto;padding:0 28px;}
+  section{position:relative;}
+  .eyebrow{
+    font-family:'Inter',sans-serif;
+    font-size:12.5px;
+    font-weight:700;
+    letter-spacing:0.14em;
+    text-transform:uppercase;
+    color:var(--water);
+    display:flex;
+    align-items:center;
+    gap:10px;
+    margin-bottom:16px;
+  }
+  .eyebrow::before{
+    content:"";
+    width:22px;height:1px;
+    background:var(--water);
+    display:inline-block;
+  }
+  :focus-visible{
+    outline:2px solid var(--water);
+    outline-offset:3px;
+  }
+  @media (prefers-reduced-motion: reduce){
+    *{animation-duration:0.001ms !important; animation-iteration-count:1 !important; transition-duration:0.001ms !important; scroll-behavior:auto !important;}
+  }
+
+  /* ---------- HEADER ---------- */
+  header{
+    position:sticky; top:0; z-index:100;
+    background:rgba(27,32,36,0.92);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav{
+    display:flex; align-items:center; justify-content:space-between;
+    padding:16px 28px;
+    max-width:var(--wrap); margin:0 auto;
+  }
+  .logo{
+    display:flex; align-items:baseline; gap:9px;
+    font-family:'Archivo',sans-serif;
+    font-weight:800;
+    font-size:21px;
+    color:var(--white);
+    letter-spacing:0.01em;
+  }
+  .logo span{
+    font-family:'Inter',sans-serif;
+    font-weight:500;
+    font-size:11px;
+    color:var(--steel-light);
+    letter-spacing:0.09em;
+    text-transform:uppercase;
+  }
+  .nav-links{display:flex; gap:32px; list-style:none; margin:0; padding:0;}
+  .nav-links a{
+    color:var(--silver); font-size:14px; font-weight:500;
+    transition:color 0.15s ease;
+  }
+  .nav-links a:hover{color:var(--white);}
+  .nav-cta{
+    background:var(--water);
+    color:var(--white) !important;
+    padding:10px 20px;
+    border-radius:var(--radius);
+    font-size:13.5px;
+    font-weight:600;
+    transition:background 0.15s ease;
+  }
+  .nav-cta:hover{background:var(--water-deep);}
+  .nav-toggle{display:none;}
+  @media (max-width:860px){
+    .nav-links{display:none;}
+  }
+
+  /* ---------- HERO ---------- */
+  .hero{
+    background:
+      radial-gradient(ellipse 900px 500px at 85% -10%, rgba(62,112,137,0.25), transparent 60%),
+      linear-gradient(180deg, var(--charcoal) 0%, var(--charcoal) 100%);
+    color:var(--white);
+    padding:76px 0 0;
+    overflow:hidden;
+  }
+  .hero-grid{
+    display:grid;
+    grid-template-columns:1.05fr 0.95fr;
+    gap:40px;
+    align-items:center;
+  }
+  @media (max-width:900px){
+    .hero-grid{grid-template-columns:1fr; gap:8px;}
+  }
+  .hero h1{
+    font-size:clamp(32px, 4.6vw, 54px);
+    line-height:1.06;
+    color:var(--white);
+  }
+  .hero h1 em{
+    font-style:normal;
+    color:var(--silver);
+    display:block;
+    font-weight:600;
+    font-size:0.56em;
+    margin-top:14px;
+    letter-spacing:0;
+  }
+  .hero p.lede{
+    margin-top:22px;
+    font-size:17px;
+    color:var(--steel-light);
+    max-width:46ch;
+  }
+  .hero-ctas{
+    margin-top:34px;
+    display:flex;
+    gap:14px;
+    flex-wrap:wrap;
+  }
+  .btn{
+    display:inline-flex; align-items:center; gap:9px;
+    padding:14px 24px;
+    border-radius:var(--radius);
+    font-size:14.5px;
+    font-weight:600;
+    font-family:'Inter',sans-serif;
+    border:1px solid transparent;
+    cursor:pointer;
+    transition:transform 0.15s ease, background 0.15s ease, border-color 0.15s ease;
+  }
+  .btn:hover{transform:translateY(-1px);}
+  .btn-primary{ background:var(--brand-red); color:var(--white); }
+  .btn-primary:hover{ background:var(--brand-red-deep); }
+  .btn-ghost{ background:transparent; color:var(--white); border-color:var(--line); }
+  .btn-ghost:hover{ border-color:var(--silver); }
+  .btn svg{width:17px;height:17px;}
+
+  /* signature cross-section diagram */
+  .diagram-wrap{
+    position:relative;
+    padding:20px 0 60px;
+  }
+  .diagram-caption{
+    text-align:center;
+    font-size:12.5px;
+    color:var(--steel-light);
+    letter-spacing:0.06em;
+    text-transform:uppercase;
+    margin-top:10px;
+  }
+  .drop{
+    animation:fall 2.6s ease-in infinite;
+  }
+  .drop:nth-child(2){animation-delay:0.9s;}
+  .drop:nth-child(3){animation-delay:1.7s;}
+  @keyframes fall{
+    0%{ transform:translateY(0); opacity:0; }
+    10%{ opacity:1; }
+    75%{ opacity:1; }
+    100%{ transform:translateY(46px); opacity:0; }
+  }
+
+  /* ---------- MARQUEE TAGLINES ---------- */
+  .tagline-strip{
+    background:var(--ink);
+    border-top:1px solid var(--line);
+    border-bottom:1px solid var(--line);
+    padding:16px 0;
+    overflow:hidden;
+    white-space:nowrap;
+  }
+  .tagline-track{
+    display:inline-flex;
+    gap:56px;
+    animation:scroll 32s linear infinite;
+  }
+  @keyframes scroll{
+    from{transform:translateX(0);}
+    to{transform:translateX(-50%);}
+  }
+  .tagline-track span{
+    font-family:'Archivo',sans-serif;
+    font-weight:600;
+    font-size:14.5px;
+    color:var(--steel-light);
+    letter-spacing:0.02em;
+  }
+  .tagline-track span.dot::after{
+    content:"—";
+    margin-left:56px;
+    color:var(--water);
+  }
+
+  /* ---------- LIGHT SECTIONS ---------- */
+  .section{ padding:88px 0; }
+  .section-tight{padding:64px 0;}
+  .section-light{ background:var(--white); }
+  .section-offwhite{ background:var(--offwhite); }
+  .section-dark{ background:var(--charcoal); color:var(--white); }
+
+  .head-row{
+    max-width:640px;
+    margin-bottom:48px;
+  }
+  .head-row h2{
+    font-size:clamp(26px,3.2vw,36px);
+    color:var(--ink);
+    line-height:1.15;
+  }
+  .section-dark .head-row h2{color:var(--white);}
+  .head-row p{
+    margin-top:16px;
+    color:var(--steel);
+    font-size:15.5px;
+    max-width:56ch;
+  }
+  .section-dark .head-row p{color:var(--steel-light);}
+
+  /* problem/solution two-up */
+  .split{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:56px;
+    align-items:start;
+  }
+  @media (max-width:860px){ .split{grid-template-columns:1fr;} }
+  .split h3{
+    font-size:19px;
+    margin-bottom:14px;
+  }
+  .split p{ color:var(--steel); font-size:15.5px; }
+  .section-dark .split p{ color:var(--steel-light); }
+  .card-label{
+    display:inline-block;
+    font-size:11.5px;
+    font-weight:700;
+    letter-spacing:0.1em;
+    text-transform:uppercase;
+    padding:5px 11px;
+    border-radius:2px;
+    margin-bottom:16px;
+  }
+  .card-label.problem{ background:rgba(124,35,49,0.12); color:var(--brand-red); }
+  .card-label.solution{ background:rgba(62,112,137,0.14); color:var(--water-deep); }
+
+  /* benefits checklist */
+  .benefits{
+    display:grid;
+    grid-template-columns:repeat(2, 1fr);
+    gap:0;
+    border-top:1px solid var(--line-dark);
+  }
+  @media (max-width:700px){ .benefits{grid-template-columns:1fr;} }
+  .benefit{
+    display:flex; gap:14px;
+    padding:20px 4px;
+    border-bottom:1px solid var(--line-dark);
+  }
+  .benefits > .benefit:nth-child(odd){ border-right:1px solid var(--line-dark); padding-right:28px; }
+  @media (max-width:700px){ .benefits > .benefit:nth-child(odd){border-right:none;} }
+  .benefit svg{ width:20px; height:20px; flex-shrink:0; color:var(--water); margin-top:2px; }
+  .benefit span{ font-size:15px; color:var(--ink); font-weight:500; }
+
+  /* comparison table */
+  .compare{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    border:1px solid var(--line-dark);
+    border-radius:6px;
+    overflow:hidden;
+  }
+  @media (max-width:760px){ .compare{grid-template-columns:1fr;} }
+  .compare-col{ padding:32px 30px; }
+  .compare-col.old{ background:var(--offwhite); }
+  .compare-col.new{ background:var(--ink); color:var(--white); }
+  .compare-col h4{
+    font-family:'Archivo',sans-serif; font-weight:700; font-size:15.5px;
+    text-transform:uppercase; letter-spacing:0.04em;
+    margin-bottom:20px;
+  }
+  .compare-col.old h4{ color:var(--steel); }
+  .compare-col.new h4{ color:var(--silver); }
+  .compare-list{ list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:13px; }
+  .compare-list li{ display:flex; gap:10px; font-size:14.5px; }
+  .compare-col.old .compare-list li::before{ content:"×"; color:var(--brand-red); font-weight:700; }
+  .compare-col.new .compare-list li::before{ content:"✓"; color:#5BA8C4; font-weight:700; }
+
+  /* finishes gallery */
+  .finish-layout{
+    display:grid;
+    grid-template-columns:0.9fr 1.1fr;
+    gap:56px;
+    align-items:center;
+  }
+  @media (max-width:860px){ .finish-layout{grid-template-columns:1fr;} }
+  .finish-img{
+    border-radius:6px;
+    overflow:hidden;
+    border:1px solid var(--line-dark);
+  }
+  .finish-swatches{ display:flex; gap:14px; margin-top:26px; }
+  .swatch{ flex:1; text-align:center; }
+  .swatch-chip{
+    height:52px; border-radius:4px; margin-bottom:10px;
+    border:1px solid rgba(255,255,255,0.08);
+  }
+  .swatch span{ font-size:12.5px; color:var(--steel); font-weight:500; }
+
+  .profile-strip{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:14px;
+    margin-top:56px;
+  }
+  @media (max-width:700px){ .profile-strip{grid-template-columns:repeat(2,1fr);} }
+  .profile-strip img{
+    border-radius:5px;
+    aspect-ratio:1/1;
+    object-fit:cover;
+    border:1px solid var(--line-dark);
+  }
+
+  /* ideal for grid */
+  .ideal-grid{
+    display:grid;
+    grid-template-columns:repeat(4, 1fr);
+    gap:1px;
+    background:var(--line-dark);
+    border:1px solid var(--line-dark);
+  }
+  @media (max-width:860px){ .ideal-grid{grid-template-columns:repeat(2,1fr);} }
+  @media (max-width:480px){ .ideal-grid{grid-template-columns:1fr;} }
+  .ideal-item{
+    background:var(--white);
+    padding:28px 22px;
+    display:flex; flex-direction:column; gap:12px;
+  }
+  .ideal-item svg{ width:24px; height:24px; color:var(--water); }
+  .ideal-item span{ font-size:14.5px; font-weight:600; color:var(--ink); }
+
+  /* CTA band */
+  .cta-band{
+    background:linear-gradient(120deg, var(--brand-red-deep), var(--brand-red));
+    color:var(--white);
+    padding:64px 0;
+    text-align:center;
+  }
+  .cta-band h2{ font-size:clamp(24px,3vw,32px); color:var(--white); }
+  .cta-band p{ color:rgba(255,255,255,0.82); margin-top:14px; font-size:15.5px; }
+  .cta-band .hero-ctas{ justify-content:center; margin-top:30px; }
+  .cta-band .btn-ghost{ border-color:rgba(255,255,255,0.4); }
+
+  /* contact */
+  .contact-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:64px;
+  }
+  @media (max-width:860px){ .contact-grid{grid-template-columns:1fr; gap:40px;} }
+  .field{ margin-bottom:18px; }
+  .field label{
+    display:block; font-size:13px; font-weight:600; color:var(--silver);
+    margin-bottom:7px;
+  }
+  .field input, .field textarea{
+    width:100%;
+    background:var(--charcoal-2);
+    border:1px solid var(--line);
+    border-radius:4px;
+    padding:13px 14px;
+    color:var(--white);
+    font-family:'Inter',sans-serif;
+    font-size:14.5px;
+  }
+  .field input:focus, .field textarea:focus{ border-color:var(--water); outline:none; }
+  .field textarea{ resize:vertical; min-height:110px; }
+  .form-submit{ width:100%; justify-content:center; margin-top:6px; }
+  .contact-side h3{ font-size:20px; color:var(--white); margin-bottom:18px; }
+  .contact-line{
+    display:flex; align-items:center; gap:12px;
+    padding:16px 0;
+    border-bottom:1px solid var(--line);
+  }
+  .contact-line svg{ width:19px; height:19px; color:var(--water); flex-shrink:0; }
+  .contact-line a, .contact-line span.val{ font-size:15px; color:var(--silver); }
+  .whatsapp-cta{
+    margin-top:26px;
+    display:inline-flex; align-items:center; gap:10px;
+    background:#25D366;
+    color:#0b3b22 !important;
+    font-weight:700;
+    padding:13px 22px;
+    border-radius:5px;
+    font-size:14.5px;
+  }
+  .whatsapp-cta svg{ width:19px; height:19px; }
+  .form-note{ font-size:12.5px; color:var(--steel-light); margin-top:12px; }
+
+  /* footer */
+  footer{
+    background:var(--ink);
+    color:var(--steel-light);
+    padding:34px 0;
+    font-size:13px;
+  }
+  .footer-row{
+    display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px;
+  }
+  .footer-row .logo{ font-size:16px; }
+
+  /* floating whatsapp button */
+  .float-wa{
+    position:fixed;
+    bottom:22px; right:22px;
+    z-index:200;
+    background:#25D366;
+    width:56px;height:56px;
+    border-radius:50%;
+    display:flex; align-items:center; justify-content:center;
+    box-shadow:0 6px 18px rgba(0,0,0,0.28);
+    transition:transform 0.15s ease;
+  }
+  .float-wa:hover{ transform:scale(1.06); }
+  .float-wa svg{ width:28px; height:28px; color:#0b3b22; }
+</style>
+</head>
+<body>
+
+<header>
+  <nav class="nav">
+    <a href="#top" class="logo">G2BMS<span>Ideas</span></a>
+    <ul class="nav-links">
+      <li><a href="#solution">The Solution</a></li>
+      <li><a href="#finishes">Finishes</a></li>
+      <li><a href="#ideal-for">Ideal For</a></li>
+      <li><a href="#contact" class="nav-cta">Get a Quote</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <h1>Stop Repairing Your Walls.<em>Start Protecting Them.</em></h1>
+          <p class="lede">The smart solution for stronger, longer-lasting perimeter walls — G2BMS Aluminium Alloy Wall Capping seals out water where deterioration begins.</p>
+          <div class="hero-ctas">
+            <a href="#contact" class="btn btn-primary">
+              Get a Quote
+            </a>
+            <a href="https://wa.me/2347078343139?text=Hi%20G2BMS%2C%20I%27d%20like%20to%20find%20out%20more%20about%20your%20wall%20capping." target="_blank" rel="noopener" class="btn btn-ghost">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.7-.8-1.9-.9-.3-.1-.4-.1-.6.1-.2.3-.7.9-.8 1-.2.2-.3.2-.5.1-.3-.1-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.1.2-.3.3-.4.1-.2 0-.4 0-.5C11 9 10.5 7.8 10.3 7.3c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-1 1-1 2.4s1 2.8 1.1 3c.1.2 2 3 4.8 4.3.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.5-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.3-.1-.2-.3-.2-.6-.3z"/><path d="M12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.5 1.3 5L2 22l5.2-1.4c1.4.8 3.1 1.2 4.8 1.2 5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3.1.8.8-3-.2-.3C4 14.9 3.6 13.5 3.6 12c0-4.6 3.8-8.4 8.4-8.4s8.4 3.8 8.4 8.4-3.8 8.2-8.4 8.2z"/></svg>
+              Chat on WhatsApp
+            </a>
+          </div>
+        </div>
+
+        <!-- signature cross-section diagram -->
+        <div class="diagram-wrap">
+          <svg viewBox="0 0 420 320" width="100%" role="img" aria-label="Cross-section diagram of a perimeter wall with aluminium alloy wall capping sealing out rainwater">
+            <defs>
+              <linearGradient id="capGrad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#D8DEE3"/>
+                <stop offset="100%" stop-color="#98A4AC"/>
+              </linearGradient>
+              <linearGradient id="wallGrad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#3A4249"/>
+                <stop offset="100%" stop-color="#2A3036"/>
+              </linearGradient>
+            </defs>
+
+            <!-- sky/rain zone -->
+            <g stroke="#5B6670" stroke-width="1.4" stroke-linecap="round" opacity="0.55">
+              <line x1="60" y1="18" x2="52" y2="42"/>
+              <line x1="110" y1="10" x2="102" y2="34"/>
+              <line x1="330" y1="18" x2="322" y2="42"/>
+              <line x1="370" y1="30" x2="362" y2="52"/>
+            </g>
+
+            <!-- wall body -->
+            <rect x="150" y="130" width="120" height="170" fill="url(#wallGrad)"/>
+            <!-- brick lines -->
+            <g stroke="#1B2024" stroke-width="1" opacity="0.5">
+              <line x1="150" y1="160" x2="270" y2="160"/>
+              <line x1="150" y1="190" x2="270" y2="190"/>
+              <line x1="150" y1="220" x2="270" y2="220"/>
+              <line x1="150" y1="250" x2="270" y2="250"/>
+              <line x1="150" y1="280" x2="270" y2="280"/>
+            </g>
+
+            <!-- capping profile sitting on wall, overhanging both sides -->
+            <path d="M128 108 L292 108 L292 132 L272 132 L272 150 L148 150 L148 132 L128 132 Z" fill="url(#capGrad)" stroke="#7C8790" stroke-width="1"/>
+            <!-- capping top highlight -->
+            <rect x="128" y="108" width="164" height="7" fill="#EDF0F2"/>
+
+            <!-- drips sliding off the capping edge, away from wall -->
+            <g class="drop" fill="#3E7089">
+              <ellipse cx="120" cy="140" rx="4" ry="6"/>
+            </g>
+            <g class="drop" fill="#3E7089">
+              <ellipse cx="300" cy="140" rx="4" ry="6"/>
+            </g>
+            <g class="drop" fill="#3E7089">
+              <ellipse cx="120" cy="140" rx="3.5" ry="5"/>
+            </g>
+
+            <!-- ground line -->
+            <line x1="70" y1="300" x2="350" y2="300" stroke="#5B6670" stroke-width="1.5" opacity="0.5"/>
+
+            <!-- labels -->
+            <text x="296" y="120" font-family="Inter, sans-serif" font-size="11" fill="#8A96A0">Alloy capping</text>
+            <text x="276" y="240" font-family="Inter, sans-serif" font-size="11" fill="#8A96A0">Wall</text>
+            <text x="60" y="165" font-family="Inter, sans-serif" font-size="11" fill="#3E7089">Water diverted, not absorbed</text>
+          </svg>
+          <p class="diagram-caption">Where deterioration begins — sealed.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- tagline marquee -->
+  <div class="tagline-strip" aria-hidden="true">
+    <div class="tagline-track">
+      <span class="dot">The Last Wall Capping You'll Ever Need.</span>
+      <span class="dot">Premium Protection. Timeless Finish.</span>
+      <span class="dot">Engineered to Protect. Designed to Impress.</span>
+      <span class="dot">Strong on Protection. Elegant in Design.</span>
+      <span class="dot">The Last Wall Capping You'll Ever Need.</span>
+      <span class="dot">Premium Protection. Timeless Finish.</span>
+      <span class="dot">Engineered to Protect. Designed to Impress.</span>
+      <span class="dot">Strong on Protection. Elegant in Design.</span>
+    </div>
+  </div>
+
+  <!-- PROBLEM / SOLUTION -->
+  <section class="section section-light" id="solution">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <span class="card-label problem">The problem</span>
+          <h3>Your wall is under constant attack.</h3>
+          <p>Your boundary wall is constantly exposed to rain, harsh sunlight, wind, and changing weather conditions. Over time, these elements attack the most vulnerable part of the wall — the top — causing water to seep in, leading to cracks, peeling paint, dampness, staining, and structural deterioration. Without proper protection, maintenance becomes a recurring and costly expense.</p>
+        </div>
+        <div>
+          <span class="card-label solution">The solution</span>
+          <h3>A shield where the damage starts.</h3>
+          <p>G2BMS Aluminium Alloy Wall Capping forms a durable protective shield over the top of your wall, preventing water penetration and minimizing weather-related damage before it starts — by protecting the wall exactly where deterioration begins.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BENEFITS -->
+  <section class="section section-offwhite">
+    <div class="wrap">
+      <div class="head-row">
+        <div class="eyebrow">What it does</div>
+        <h2>More than a wall finish. Long-term protection.</h2>
+        <p>Unlike traditional concrete coping, which can crack and deteriorate over time, G2BMS Aluminium Alloy Wall Capping is corrosion-resistant, weather-resistant, lightweight, and built to perform with minimal maintenance.</p>
+      </div>
+      <div class="benefits">
+        <div class="benefit">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>
+          <span>Prevent water ingress and moisture damage</span>
+        </div>
+        <div class="benefit">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>
+          <span>Reduce cracks, peeling paint, and surface deterioration</span>
+        </div>
+        <div class="benefit">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>
+          <span>Protect walls from harsh weather and UV exposure</span>
+        </div>
+        <div class="benefit">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>
+          <span>Minimize costly repairs and ongoing maintenance</span>
+        </div>
+        <div class="benefit">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>
+          <span>Extend the lifespan of your perimeter wall</span>
+        </div>
+        <div class="benefit">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>
+          <span>Achieve a clean, modern, premium architectural finish</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMPARISON -->
+  <section class="section section-light">
+    <div class="wrap">
+      <div class="head-row">
+        <div class="eyebrow">Why aluminium alloy</div>
+        <h2>Traditional coping fails. This doesn't.</h2>
+      </div>
+      <div class="compare">
+        <div class="compare-col old">
+          <h4>Traditional Concrete Coping</h4>
+          <ul class="compare-list">
+            <li>Cracks and deteriorates over time</li>
+            <li>Absorbs water at the surface</li>
+            <li>Recurring repair and repaint costs</li>
+            <li>Finish fades and stains with age</li>
+          </ul>
+        </div>
+        <div class="compare-col new">
+          <h4>G2BMS Aluminium Alloy Capping</h4>
+          <ul class="compare-list">
+            <li>Corrosion-resistant and weather-resistant</li>
+            <li>Lightweight, engineered for lasting performance</li>
+            <li>Minimal maintenance required</li>
+            <li>Clean, modern, premium architectural finish</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FINISHES -->
+  <section class="section section-offwhite" id="finishes">
+    <div class="wrap">
+      <div class="head-row">
+        <div class="eyebrow">Finishes</div>
+        <h2>Choose the finish that fits your build.</h2>
+        <p>G2BMS Aluminium Alloy Wall Capping comes in a range of premium finishes so it complements the architecture it protects.</p>
+      </div>
+      <div class="finish-layout">
+        <div class="finish-img">
+          <img src="assets/finishes.jpg" alt="G2BMS Aluminium Alloy Wall Capping shown in three finishes stacked: Metal Coffee, Yingxuan Grey, and Black">
+        </div>
+        <div>
+          <p style="color:var(--steel); font-size:15.5px;">Every profile is manufactured to the same corrosion-resistant standard — the finish is where you make it yours.</p>
+          <div class="finish-swatches">
+            <div class="swatch">
+              <div class="swatch-chip" style="background:#3B2E28;"></div>
+              <span>Metal Coffee</span>
+            </div>
+            <div class="swatch">
+              <div class="swatch-chip" style="background:#5C6469;"></div>
+              <span>Yingxuan Grey</span>
+            </div>
+            <div class="swatch">
+              <div class="swatch-chip" style="background:#1C1E20;"></div>
+              <span>Black</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="profile-strip">
+        <img src="assets/profile-1.jpg" alt="G2BMS wall capping aluminium profile, close view">
+        <img src="assets/profile-2.jpg" alt="G2BMS wall capping profiles showing internal channel design">
+        <img src="assets/profile-3.jpg" alt="G2BMS wall capping profile stack">
+        <img src="assets/profile-4.jpg" alt="G2BMS wall capping profiles ready for installation">
+      </div>
+    </div>
+  </section>
+
+  <!-- IDEAL FOR -->
+  <section class="section section-light" id="ideal-for">
+    <div class="wrap">
+      <div class="head-row">
+        <div class="eyebrow">Where it's used</div>
+        <h2>Ideal for any perimeter wall worth protecting.</h2>
+      </div>
+      <div class="ideal-grid">
+        <div class="ideal-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/></svg>
+          <span>Residential Homes</span>
+        </div>
+        <div class="ideal-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="8" width="7" height="13"/><rect x="14" y="4" width="7" height="17"/></svg>
+          <span>Estates &amp; Gated Communities</span>
+        </div>
+        <div class="ideal-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="3" width="16" height="18"/><line x1="9" y1="8" x2="9" y2="8"/><line x1="15" y1="8" x2="15" y2="8"/></svg>
+          <span>Commercial Buildings</span>
+        </div>
+        <div class="ideal-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 21h18"/><path d="M5 21V7l7-4 7 4v14"/></svg>
+          <span>Hotels</span>
+        </div>
+        <div class="ideal-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5"/></svg>
+          <span>Schools</span>
+        </div>
+        <div class="ideal-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2v20"/><path d="M5 9h14"/><path d="M7 21V9l5-6 5 6v12"/></svg>
+          <span>Churches</span>
+        </div>
+        <div class="ideal-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 21V9l5 4V9l5 4V9l5 4v8z"/></svg>
+          <span>Factories</span>
+        </div>
+        <div class="ideal-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2l9 4v2H3V6z"/><path d="M5 8v11M9 8v11M15 8v11M19 8v11"/><path d="M3 21h18"/></svg>
+          <span>Government Projects</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BAND -->
+  <section class="cta-band">
+    <div class="wrap">
+      <h2>Don't wait until your walls start failing.</h2>
+      <p>Protect your investment before weather damage begins — because every strong wall deserves lasting protection.</p>
+      <div class="hero-ctas">
+        <a href="#contact" class="btn btn-primary" style="background:var(--ink);">Get a Quote</a>
+        <a href="https://wa.me/2347078343139?text=Hi%20G2BMS%2C%20I%27d%20like%20to%20find%20out%20more%20about%20your%20wall%20capping." target="_blank" rel="noopener" class="btn btn-ghost">Chat on WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section section-dark" id="contact">
+    <div class="wrap">
+      <div class="head-row">
+        <div class="eyebrow">Get in touch</div>
+        <h2>Protect your walls before the damage starts.</h2>
+        <p>Tell us about your project and we'll get back to you with the right capping profile and finish for your wall.</p>
+      </div>
+
+      <div class="contact-grid">
+        <form id="quoteForm" action="https://api.web3forms.com/submit" method="POST">
+          <input type="hidden" name="access_key" value="YOUR_WEB3FORMS_ACCESS_KEY">
+          <input type="hidden" name="subject" value="New quote request from g2bms.com">
+          <div class="field">
+            <label for="name">Full name</label>
+            <input type="text" id="name" name="name" required>
+          </div>
+          <div class="field">
+            <label for="phone">Phone number</label>
+            <input type="tel" id="phone" name="phone" required>
+          </div>
+          <div class="field">
+            <label for="location">Project location</label>
+            <input type="text" id="location" name="location" placeholder="City / area">
+          </div>
+          <div class="field">
+            <label for="message">Tell us about your wall</label>
+            <textarea id="message" name="message" placeholder="Approx. wall length, finish preference, timeline..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary form-submit">Send Request</button>
+          <p class="form-note">Submissions are emailed directly to G2BMS — no account or app needed.</p>
+        </form>
+
+        <div class="contact-side">
+          <h3>Reach us directly</h3>
+          <div class="contact-line">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.1-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .3 2 .7 3a2 2 0 0 1-.4 2.1L8 10.2a16 16 0 0 0 6 6l1.4-1.4a2 2 0 0 1 2.1-.4c1 .4 2 .6 3 .7a2 2 0 0 1 1.7 2z"/></svg>
+            <span class="val">+234 707 834 3139</span>
+          </div>
+          <div class="contact-line">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4h16v16H4z"/><path d="M22 6l-10 7L2 6"/></svg>
+            <a href="mailto:customerservice@g2bms.com">customerservice@g2bms.com</a>
+          </div>
+          <a href="https://wa.me/2347078343139?text=Hi%20G2BMS%2C%20I%27d%20like%20to%20find%20out%20more%20about%20your%20wall%20capping." target="_blank" rel="noopener" class="whatsapp-cta">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.7-.8-1.9-.9-.3-.1-.4-.1-.6.1-.2.3-.7.9-.8 1-.2.2-.3.2-.5.1-.3-.1-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.1.2-.3.3-.4.1-.2 0-.4 0-.5C11 9 10.5 7.8 10.3 7.3c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-1 1-1 2.4s1 2.8 1.1 3c.1.2 2 3 4.8 4.3.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.5-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.3-.1-.2-.3-.2-.6-.3z"/><path d="M12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.5 1.3 5L2 22l5.2-1.4c1.4.8 3.1 1.2 4.8 1.2 5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3.1.8.8-3-.2-.3C4 14.9 3.6 13.5 3.6 12c0-4.6 3.8-8.4 8.4-8.4s8.4 3.8 8.4 8.4-3.8 8.2-8.4 8.2z"/></svg>
+            Message us on WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap footer-row">
+    <a href="#top" class="logo">G2BMS<span>Ideas</span></a>
+    <span>© 2026 G2BMS. Because every strong wall deserves lasting protection.</span>
+  </div>
+</footer>
+
+<a href="https://wa.me/2347078343139?text=Hi%20G2BMS%2C%20I%27d%20like%20to%20find%20out%20more%20about%20your%20wall%20capping." target="_blank" rel="noopener" class="float-wa" aria-label="Chat with G2BMS on WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.7-.8-1.9-.9-.3-.1-.4-.1-.6.1-.2.3-.7.9-.8 1-.2.2-.3.2-.5.1-.3-.1-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.1.2-.3.3-.4.1-.2 0-.4 0-.5C11 9 10.5 7.8 10.3 7.3c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-1 1-1 2.4s1 2.8 1.1 3c.1.2 2 3 4.8 4.3.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.5-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.3-.1-.2-.3-.2-.6-.3z"/><path d="M12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.5 1.3 5L2 22l5.2-1.4c1.4.8 3.1 1.2 4.8 1.2 5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3.1.8.8-3-.2-.3C4 14.9 3.6 13.5 3.6 12c0-4.6 3.8-8.4 8.4-8.4s8.4 3.8 8.4 8.4-3.8 8.2-8.4 8.2z"/></svg>
+</a>
+
+<script>
+  // Optional: show a thank-you state after Web3Forms submit without leaving the page
+  const form = document.getElementById('quoteForm');
+  form.addEventListener('submit', function(e){
+    const key = form.querySelector('[name="access_key"]').value;
+    if(key === 'YOUR_WEB3FORMS_ACCESS_KEY'){
+      e.preventDefault();
+      alert('Form is almost ready — the site owner needs to add a Web3Forms access key before this form can send messages. See the setup notes.');
+    }
+  });
+</script>
+
+</body>
+</html>
